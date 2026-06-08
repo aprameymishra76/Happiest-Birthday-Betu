@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Betu ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#ffdde1,#ee9ca7);
+    overflow:hidden;
+}
+
+.page{
+    display:none;
+    height:100vh;
+    width:100%;
+    padding:30px;
+    text-align:center;
+    color:#fff;
+    animation: fadeIn 0.8s ease;
+}
+
+.active{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+h2{
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+p{
+    max-width:800px;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding:25px;
+    border-radius:20px;
+    margin-top:20px;
+    max-width:850px;
+}
+
+button{
+    margin:15px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    font-size:1rem;
+    cursor:pointer;
+    background:white;
+    color:#e75480;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.photo{
+    width:180px;
+    height:180px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.25);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:1rem;
+}
+
+.reason-list{
+    text-align:left;
+    max-width:700px;
+    font-size:1.1rem;
+    line-height:2;
+}
+
+.hidden{
+    display:none;
+}
+
+#giftMessage{
+    margin-top:25px;
+    font-size:1.2rem;
+}
+
+.couple{
+    font-size:3rem;
+    margin:20px 0;
+}
+
+.hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.heart{
+    position:absolute;
+    color:white;
+    animation:float 8s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+</style>
+</head>
+<script>
+let currentPage = 0;
+const pages = document.querySelectorAll('.page');
+function nextPage() {
+if (currentPage < pages.length - 1) {
+pages[currentPage].classList.remove('active');
+currentPage++;
+pages[currentPage].classList.add('active');
+}
+}
+
+</script>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<!-- PAGE 1 -->
+<div class="page active">
+    <h1>🎂 Happy Birthday Betu ❤️</h1>
+
+    <div class="card">
+        <p>
+            Welcome to your special birthday website.
+            <br><br>
+            A little surprise made with lots of love just for you. 💕
+        </p>
+    </div>
+
+    <button onclick="nextPage()">Next ➜</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+    <h2>📸 Our Memories</h2>
+
+    <div class="gallery">
+        <div class="photo">Add Photo 1</div>
+        <div class="photo">Add Photo 2</div>
+        <div class="photo">Add Photo 3</div>
+        <div class="photo">Add Photo 4</div>
+    </div>
+
+    <div>
+        <button onclick="prevPage()">⬅️ Back</button>
+        <button onclick="nextPage()">Next ➜</button>
+    </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+    <h2>💌 A Letter For You</h2>
+
+    <div class="card">
+        <p>
+            Dear Betu,
+            <br><br>
+            Write your love letter here later...
+            <br><br>
+            With Love ❤️
+        </p>
+    </div>
+
+    <div>
+        <button onclick="prevPage()">⬅️ Back</button>
+        <button onclick="nextPage()">Next ➜</button>
+    </div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page">
+    <h2>❤️ Reasons I Love You</h2>
+
+    <div class="card reason-list">
+        1. Your smile brightens my day.<br>
+        2. You always support me.<br>
+        3. You make ordinary moments special.<br>
+        4. You understand me.<br>
+        5. You make me happy just by being yourself.<br>
+        <br>
+        Add more reasons here...
+    </div>
+
+    <div>
+        <button onclick="prevPage()">⬅️ Back</button>
+        <button onclick="nextPage()">Next ➜</button>
+    </div>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page">
+    <h2>🎁 Open Your Gift</h2>
+
+    <button onclick="openGift()">Open Gift ❤️</button>
+
+    <div id="giftMessage" class="hidden">
+        <div class="couple">🥰 👫 💕</div>
+
+        <div class="card">
+            <p>
+                I will give you your gift when I come to Sidhi. 🎁
+                <br><br>
+                Till then, you have my warm hug 🤗
+                and lots and lots of kisses 😘😘😘
+                <br><br>
+                🌹💕❤️💞
+                <br><br>
+                Happy Birthday Betu!
+            </p>
+        </div>
+    </div>
+
+    <div>
+        <button onclick="prevPage()">⬅️ Back</button>
+        <button onclick="nextPage()">Next ➜</button>
+    </div>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page">
+    <h1>🌷 Once Again...</h1>
+
+    <div class="card">
+        <p>
+            🎂 Happy Birthday Betu ❤️
+            <br><br>
+            I love you a lot.
+            <br><br>
+            I miss you so much and I can't wait to see you again.
+            <br><br>
+            Thank you fo
